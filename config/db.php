@@ -1,9 +1,9 @@
 <?php
-$host     = "localhost";
-$user     = "root";
-$password = "";
-$database = "ledgerly_db";
-$port     = 3307;
+$host     = "sql307.infinityfree.com";
+$user     = "if0_41695109";
+$password = "Ishaa2507";
+$database = "if0_41695109_ledgerly";
+$port     = 3306;
 
 $conn = new mysqli($host, $user, $password, $database, $port);
 
