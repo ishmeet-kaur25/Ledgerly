@@ -8,7 +8,7 @@ $port     = 3306;
 $conn = new mysqli($host, $user, $password, $database, $port);
 
 if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
+    die("Connection failed: " . $conn->connect_error . " | Host: " . $host . " | User: " . $user . " | DB: " . $database);
 }
 
 $conn->set_charset("utf8mb4");
